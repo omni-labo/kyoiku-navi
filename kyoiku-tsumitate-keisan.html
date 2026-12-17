@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教育費の積立計算ツール｜目標額と進学時期から毎月の積立額が分かる｜子どもの習い事ナビ</title>
+<meta name="description" content="目標額・子どもの年齢・進学時期を入れるだけで毎月の積立額の目安を計算できる無料ツール。文部科学省「子供の学習費調査」の参考値も掲載しています。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- tech-seo:2026-12-05 -->
+<link rel="canonical" href="https://omni-labo.github.io/kyoiku-navi/kyoiku-tsumitate-keisan.html">
+<meta property="og:title" content="教育費の積立計算ツール｜目標額と進学時期から毎月の積立額が分かる｜子どもの習い事ナビ">
+<meta property="og:description" content="目標額・子どもの年齢・進学時期を入れるだけで毎月の積立額の目安を計算できる無料ツール。文部科学省「子供の学習費調査」の参考値も掲載しています。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://omni-labo.github.io/kyoiku-navi/kyoiku-tsumitate-keisan.html">
+<meta property="og:site_name" content="子どもの習い事ナビ">
+<meta property="og:image" content="https://images.pexels.com/photos/6011945/pexels-photo-6011945.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="教育費の積立計算ツール｜目標額と進学時期から毎月の積立額が分かる｜子どもの習い事ナビ">
+<meta name="twitter:description" content="目標額・子どもの年齢・進学時期を入れるだけで毎月の積立額の目安を計算できる無料ツール。文部科学省「子供の学習費調査」の参考値も掲載しています。">
+<meta name="twitter:image" content="https://images.pexels.com/photos/6011945/pexels-photo-6011945.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+
+
+</head>
+<style>
+.tool-box{border:2px solid #26241f;border-radius:12px;padding:20px 18px;margin:24px 0;background:#fffdf6}
+.tool-box label{display:block;font-weight:700;margin:14px 0 4px}
+.tool-box input,.tool-box select{width:100%;max-width:320px;padding:10px;font-size:16px;border:1px solid #999;border-radius:8px;box-sizing:border-box}
+.tool-box .row{display:flex;gap:12px;flex-wrap:wrap}.tool-box .row>div{flex:1;min-width:140px}
+.tool-result{margin-top:18px;padding:16px;background:#f3efe4;border-radius:10px;font-size:17px;line-height:1.9}
+.tool-result strong{font-size:22px}
+.tool-note{font-size:13px;color:#555;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">子どもの習い事<span class="accent">ナビ</span><small>KYOIKU NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
+</nav>
+</div>
+</header>
+
+<main class="wrap-narrow">
+<nav class="crumbs"><a href="index.html">トップ</a><span class="sep">›</span><span>無料計算ツール</span><span class="sep">›</span><span>教育費の積立計算ツール</span></nav>
+<span class="kicker">無料計算ツール</span>
+<h1 class="article-title">教育費の積立計算ツール</h1>
+<p class="lede">目標額・子どもの年齢・進学時期を入れるだけで毎月の積立額の目安を計算できる無料ツール。文部科学省「子供の学習費調査」の参考値も掲載しています。</p>
+<div class="byline"><span class="who">教育ラボ編集部</span><span>公開：2026年12月17日</span><span>無料ツール</span></div>
+<div class="prose">
+
+<section id="s1"><h2><span class="no">01</span>教育費の積立、毎月いくら必要？</h2>
+<p>目標額と「何歳までに貯めるか」を入れると、毎月の積立額の目安を計算します。入力内容は送信・保存されません。目標額の参考として、文部科学省「令和5年度 子供の学習費調査」（2026年1月16日訂正版）の学習費総額（1人あたり年額、学校教育費・給食費・学校外活動費の合計）は、公立小学校336,265円、私立小学校1,828,112円、公立中学校542,475円、私立中学校1,560,359円、公立高等学校（全日制）597,752円、私立高等学校（全日制）1,030,283円です。</p>
+<div class="tool-box">
+<div class="row">
+<div><label for="goal">目標額（円）</label><input id="goal" type="number" min="0" step="10000" value="2000000"></div>
+<div><label for="age">子どもの現在の年齢（歳）</label><input id="age" type="number" min="0" max="17" value="3"></div>
+<div><label for="targetAge">何歳までに貯めるか（歳）</label><input id="targetAge" type="number" min="1" max="22" value="18"></div>
+<div><label for="saved">すでに貯まっている額（円）</label><input id="saved" type="number" min="0" step="10000" value="0"></div>
+<div><label for="rate">想定利回り（年％・分からなければ0）</label><input id="rate" type="number" min="0" max="10" step="0.1" value="0"></div>
+</div>
+<p class="tool-note">目標額の入力例：公立中学校3年分の学習費総額目安 約163万円（542,475円×3年）／公立高等学校3年分 約179万円（597,752円×3年）／私立高等学校3年分 約309万円（1,030,283円×3年）。いずれも上記調査の平均値からの目安です。</p>
+<div class="tool-result" id="r2"></div>
+<p class="tool-note">※利回りは将来の運用成果を保証するものではありません。0％で計算すると、単純に目標額を月数で割った額になります。実際の教育費は進路・地域・学校外活動の有無で大きく変わります。</p>
+</div>
+</section>
+<section id="s2"><h2><span class="no">02</span>出典と注意点</h2>
+<p>参考値は文部科学省「令和5年度 子供の学習費調査」結果のポイント（訂正版）に基づきます。学習費総額には塾・習い事などの学校外活動費も含まれます。大学の費用は含まれていないため、進学先に応じた目標設定が必要です。習い事の費用相場は<a href="hiyou.html">子どもの習い事の費用相場</a>の記事もご覧ください。</p>
+</section>
+<script>
+function yen(n){return Math.round(n).toLocaleString('ja-JP')+'円';}
+function calc2(){
+  var goal=Number(document.getElementById('goal').value)||0;
+  var age=Number(document.getElementById('age').value)||0;
+  var ta=Number(document.getElementById('targetAge').value)||0;
+  var saved=Number(document.getElementById('saved').value)||0;
+  var rate=(Number(document.getElementById('rate').value)||0)/100;
+  var months=Math.round((ta-age)*12);
+  var el=document.getElementById('r2');
+  if(months<=0){el.innerHTML='「何歳までに」は現在の年齢より大きくしてください。';return;}
+  var need=Math.max(0,goal-saved*Math.pow(1+rate,months/12));
+  var monthly;
+  if(rate>0){var r=rate/12;monthly=need*r/(Math.pow(1+r,months)-1);}
+  else{monthly=need/months;}
+  el.innerHTML='積立期間：<strong>'+months+'か月</strong>（約'+(months/12).toFixed(1)+'年）<br>毎月の積立額の目安：<strong>'+yen(monthly)+'</strong><br><span class="tool-note">目標額 '+yen(goal)+' に対して、積立総額は約 '+yen(monthly*months)+' です。</span>';
+}
+['goal','age','targetAge','saved','rate'].forEach(function(id){document.getElementById(id).addEventListener('input',calc2);});
+calc2();
+</script>
+
+</div>
+<section><h2>おすすめのサービス（PR）</h2>
+<p style="text-align:center;margin:16px 0 4px;"><a href="//af.moshimo.com/af/c/click?a_id=5928796&p_id=3871&pc_id=9595&pl_id=53680" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>よみかきそろばんくらぶのオンライン教室をチェックする</a><img src="//i.moshimo.com/af/i/impression?a_id=5928796&p_id=3871&pc_id=9595&pl_id=53680" width="1" height="1" style="border:none;" loading="lazy"></p>
+<p style="text-align:center;margin:16px 0 4px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLT+EF64WY+36T2+ZQ80I" rel="nofollow">スタディサプリ小学講座</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGTLT+EF64WY+36T2+ZQ80I" alt=""></p>
+</section>
+</main>
+
+
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">子どもの習い事<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+<a href="policy.html">選定基準・編集ポリシー</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© 教育ラボ編集部</p>
+</div>
+</footer>
+
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('ul.check li').forEach(function(li){
+    var box=li.querySelector('input[type="checkbox"]');
+    if(!box)return;
+    box.addEventListener('change',function(){li.classList.toggle('done',box.checked);});
+    li.addEventListener('click',function(e){if(e.target!==box){box.checked=!box.checked;li.classList.toggle('done',box.checked);}});
+  });
+})();
+</script>
+</body>
+</html>
