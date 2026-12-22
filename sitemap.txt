@@ -18,3 +18,4 @@ https://omni-labo.github.io/kyoiku-navi/dance.html
 https://omni-labo.github.io/kyoiku-navi/gakudo.html
 https://omni-labo.github.io/kyoiku-navi/policy.html
 https://omni-labo.github.io/kyoiku-navi/kyoiku-tsumitate-keisan.html
+https://omni-labo.github.io/kyoiku-navi/koukou-mushouka.html
