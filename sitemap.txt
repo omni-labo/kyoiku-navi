@@ -19,3 +19,8 @@ https://omni-labo.github.io/kyoiku-navi/gakudo.html
 https://omni-labo.github.io/kyoiku-navi/policy.html
 https://omni-labo.github.io/kyoiku-navi/kyoiku-tsumitate-keisan.html
 https://omni-labo.github.io/kyoiku-navi/koukou-mushouka.html
+https://omni-labo.github.io/kyoiku-navi/programming-online-ryokin.html
+https://omni-labo.github.io/kyoiku-navi/kodomo-eikaiwa-online-ryokin.html
+https://omni-labo.github.io/kyoiku-navi/soroban-gessha.html
+https://omni-labo.github.io/kyoiku-navi/juku-shunki-koshu-hiyou.html
+https://omni-labo.github.io/kyoiku-navi/naraigoto-nansai-kara.html
